@@ -1,3 +1,3 @@
-e7b0a2ba7f203bcda3868b85a6e26fcdf21519774ba5f9225562f7ab0f03c646  AbetaSduiKit-v0.10.1.xcframework.zip
-edf797f07dd87bac18137f234d87694265a70ced00eeaebda9325fc792b2ec89  AbetaWatchKit-v0.10.1.xcframework.zip
-878b6cf2551a7363246f89e50865cf1c9f65d79d64eae729fc2e1c96f93ddaf8  AbetaSwiftUI-Sources-v0.10.1.zip
+f33eb67bc69f13c69ef192abea2a76ee2ccad8938b86ee35ce7ad2ddc474bb05  AbetaSduiKit-v0.11.0.xcframework.zip
+1e7fdc38a375f7e6674a2db49515b5767a1682247878c93638cb4e40ad66aae6  AbetaWatchKit-v0.11.0.xcframework.zip
+aef310b3223fbd6759ba1fb5319e98defac454e49ea50621a2026df19de70a23  AbetaSwiftUI-Sources-v0.11.0.zip
